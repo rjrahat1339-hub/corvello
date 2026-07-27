@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[43731,["/corvello/_next/static/chunks/3qbt050rbv7cd.js","/corvello/_next/static/chunks/2-i0vz4kgb0nu.js","/corvello/_next/static/chunks/0o4l6_o_7_7nl.js","/corvello/_next/static/chunks/14mrh2-p_w84d.js","/corvello/_next/static/chunks/0hrwqwed1ixbn.js","/corvello/_next/static/chunks/151la6z1vebbn.js","/corvello/_next/static/chunks/0xslbjgwgzdii.js"],"BagView"]
+3:I[97367,["/corvello/_next/static/chunks/3qbt050rbv7cd.js","/corvello/_next/static/chunks/2-i0vz4kgb0nu.js","/corvello/_next/static/chunks/0o4l6_o_7_7nl.js","/corvello/_next/static/chunks/14mrh2-p_w84d.js","/corvello/_next/static/chunks/0hrwqwed1ixbn.js","/corvello/_next/static/chunks/151la6z1vebbn.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","section",null,{"className":"container-content pt-[calc(var(--hero-y)*0.6)] pb-[var(--section-y)]","children":["$","$L2",null,{}]}],[["$","script","script-0",{"src":"/corvello/_next/static/chunks/0xslbjgwgzdii.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"xxVVVqeoVfukn-c0Ulpff"}
+5:null
